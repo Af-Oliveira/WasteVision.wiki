@@ -5,7 +5,7 @@
 You must clone the official Ultralytics repository into the `third_party` folder:
 
 ```sh
-git clone https://github.com/ultralytics/ultralytics.git third_party/ultralytics
+git clone https://github.com/ultralytics/ultralytics.git
 ```
 
 ## 2. Activate the Virtual Environment
