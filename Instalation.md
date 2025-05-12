@@ -6,7 +6,7 @@ This repository is your guide to training detection models and utilizing them fo
 > [!IMPORTANT]
 > Requires **Python 3.11** or newer.
 
-## Installation Instructions for Windows
+## Installation Instructions 
 
 1. **Clone the Repository**
    Clone this repository to your local machine using Git:
