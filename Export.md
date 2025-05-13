@@ -2,7 +2,7 @@
 
 The `exporter.py` script allows you to export your trained YOLOv8 models for deployment on different platforms and hardware. You can access this feature by selecting the **Export** option in your virtual environment's main menu.
 
-## How It Works
+## 1. How It Works
 
 - **Model Selection:**  
   When you choose the Export option, a graphical form will appear. You can select the latest model you have trained (for example, `best.pt` in your models directory).
@@ -20,15 +20,16 @@ The `exporter.py` script allows you to export your trained YOLOv8 models for dep
 - **Export Process:**  
   After you fill in the form and confirm, the system will export the model in the selected format and save the exported files in the same directory as your original model.
 
-## Performance Benefits
+## 2. Performance Benefits
 
 Exporting your model to the **ncnn** format can significantly improve inference performance and reduce resource usage, especially when running on low-power hardware like a Raspberry Pi.
 
-## Automatic Dependency Handling
+## 3. Automatic Dependency Handling
 
 To use the export feature, the system requires the `ncnn` Python package.  
 **You do not need to install it manually**—the script will automatically detect if `ncnn` is missing and install it for you before proceeding with the export.
 
----
+## 4. Notes
 
-By using the export feature, you ensure your models are ready for efficient deployment on a wide range of devices, including those with limited computational resources. You are also free to extend the script to support additional export formats as your project evolves.
+- By using the export feature, you ensure your models are ready for efficient deployment on a wide range of devices, including those with limited computational resources.
+- You are free to extend the script to support additional export formats as your project evolves.
