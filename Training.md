@@ -55,22 +55,7 @@ After training starts, you can monitor logs and metrics in real time using Tenso
    ```
 4. Open the provided URL (usually http://localhost:6006) in your browser to view live training metrics, graphs, and more.
 
-## 5. Example Workflow
-
-1. Clone the repository and Ultralytics into `third_party`.
-2. Run the setup script to create environments and directories.
-3. Activate the YOLOv8 environment using the activation script.
-4. From the main menu, choose "Install Requirements" and select any extras you want (including logging for TensorBoard).
-5. After requirements are installed, exit to the environment prompt.
-6. Install Ultralytics:
-   ```sh
-   pip install ultralytics
-   ```
-7. Re-enter the main menu using the post-activation script (`post_activate.bat` or `post_activate.sh`).
-8. Choose "Train" and configure your training.
-9. While training is running, open a second terminal and run TensorBoard as described above.
-
-## 6. Notes
+## 5. Notes
 
 - The main menu and environment logic are defined in `config.json` and managed by the setup scripts.
 - Each environment is set up to launch its own `main.py` for easy workflow management.
