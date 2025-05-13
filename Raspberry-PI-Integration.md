@@ -565,4 +565,3 @@ Whether you're building a smart security system, an interactive robot, or just e
 
 Remember that working with computer vision often requires experimentation to find the right balance between accuracy and performance for your specific application. Don't be afraid to adjust parameters, try different models, and optimize your setup to suit your needs.
 
-Happy detecting!
