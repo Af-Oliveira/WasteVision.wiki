@@ -4,7 +4,7 @@ YOLO World represents a significant advancement in object detection technology, 
 
 The following implementation demonstrates YOLO# 1. YOLO Computer Vision on Raspberry Pi 5
 
-## Introduction
+## 1 - Introduction
 
 This comprehensive technical guide presents implementation methodologies for computer vision utilizing YOLO (You Only Look Once) models on the Raspberry Pi 5 platform. This document addresses the integration of sophisticated object detection capabilities on cost-effective, portable computational hardware.
 
