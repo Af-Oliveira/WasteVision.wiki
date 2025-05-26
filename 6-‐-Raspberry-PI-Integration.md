@@ -1,4 +1,4 @@
-## 9. YOLO World: Open-Vocabulary Detection
+## YOLO World: Open-Vocabulary Detection
 
 YOLO World represents a significant advancement in object detection technology, enabling text-prompted detection rather than relying solely on pre-defined classification categories. This capability transcends the approximately 88 categories defined in the COCO dataset, allowing for object identification based on textual descriptions.
 
@@ -36,8 +36,8 @@ The following hardware components are required for implementation:
 - **Thermal Management Solution**: An active cooling system is recommended due to increased thermal output during computational processing
 - **Power Supply**: Official Raspberry Pi power supply recommended to ensure stable voltage delivery
 - **Micro SD Card**: Minimum 16GB capacity with Class 10 speed rating
-- **Display**: Monitor with Micro-HDMI to HDMI interface capability
-- **Input Peripherals**: Standard USB keyboard and mouse
+- **Display**: Monitor with Micro-HDMI to HDMI interface capability (If needed)
+- **Input Peripherals**: Standard USB keyboard and mouse  (If needed)
 
 ## 3. Initial Raspberry Pi Setup
 
