@@ -49,7 +49,7 @@ After training starts, you can monitor logs and metrics in real time using Tenso
 
 1. Open a secondary terminal/command prompt.
 2. Activate the same environment if needed.
-3. Run the following command (replace `{number}` with your actual run number or leave as `train` to see all):
+3. Run the following command :
    ```sh
    tensorboard --logdir venvs/wv-venv_yolov8/runs/train
    ```
